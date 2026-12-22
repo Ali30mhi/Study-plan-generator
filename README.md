@@ -1,5 +1,7 @@
 # Study Plan Generator
 
+[![tests](https://github.com/Ali30mhi/Study-plan-generator/actions/workflows/tests.yml/badge.svg)](https://github.com/Ali30mhi/Study-plan-generator/actions/workflows/tests.yml)
+
 Turns your courses into a realistic, day-by-day study schedule with clock
 times — and exports it straight to your calendar.
 
@@ -64,3 +66,7 @@ collects "credit" equal to its weight, the course with the most credit gets
 the next session, and its credit drops by the total weight. This keeps the
 long-run split proportional to units while mixing courses within each day.
 A course's weight is its units, ramped up to 3x as its exam approaches.
+
+## License
+
+[MIT](LICENSE)
